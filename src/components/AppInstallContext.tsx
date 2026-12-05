@@ -5,8 +5,8 @@ interface BeforeInstallPromptEvent extends Event {
   userChoice: Promise<{ outcome: 'accepted' | 'dismissed'; platform: string }>;
 }
 
-const APK_URL = '/app-debug.apk';
-const APK_DOWNLOAD_NAME = 'app-debug.apk';
+const APK_URL = '/bd-service-portal.apk';
+const APK_DOWNLOAD_NAME = 'bd-service-portal.apk';
 
 interface Ctx {
   openModal: () => void;
